@@ -6,11 +6,12 @@ public class TicTacToe {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        int slot;
+        int slot = sc.nextInt();
 
-        System.out.print("Enter slot (1-9): ");
-        slot = sc.nextInt();
+        int row = (slot - 1) / 3;
+        int col = (slot - 1) % 3;
 
-        System.out.println("Selected slot: " + slot);
+        System.out.println("Row: " + row);
+        System.out.println("Column: " + col);
     }
 }
