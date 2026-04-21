@@ -1,17 +1,26 @@
 package org.example;
 
-import java.util.Scanner;
+public class TicTacToe{
+    public static boolean isValidMove(char[][] board, int row, int col) {
+        if (row < 0 || row > 2 || col < 0 || col > 2) {
+            return false;
+        }
+        if (board[row][col] != ' ') {
+            return false;
+        }
+        return true;
+    }
 
-public class TicTacToe {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        char[][] board = {
+                {' ', ' ', ' '},
+                {' ', ' ', ' '},
+                {' ', ' ', ' '}
+        };
 
-        int slot = sc.nextInt();
+        int row = 1;
+        int col = 1;
 
-        int row = (slot - 1) / 3;
-        int col = (slot - 1) % 3;
-
-        System.out.println("Row: " + row);
-        System.out.println("Column: " + col);
+        System.out.println(isValidMove(board, row, col));
     }
 }
