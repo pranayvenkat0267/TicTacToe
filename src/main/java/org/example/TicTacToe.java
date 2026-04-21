@@ -1,28 +1,16 @@
 package org.example;
 
-import java.util.Random;
+import java.util.Scanner;
 
 public class TicTacToe {
     public static void main(String[] args) {
-        Random rand = new Random();
-        int toss = rand.nextInt(2);
+        Scanner sc = new Scanner(System.in);
 
-        char player1Symbol;
-        char player2Symbol;
-        int currentPlayer;
+        int slot;
 
-        if (toss == 0) {
-            currentPlayer = 1;
-            player1Symbol = 'X';
-            player2Symbol = 'O';
-        } else {
-            currentPlayer = 2;
-            player1Symbol = 'O';
-            player2Symbol = 'X';
-        }
+        System.out.print("Enter slot (1-9): ");
+        slot = sc.nextInt();
 
-        System.out.println("Player " + currentPlayer + " starts");
-        System.out.println("Player 1: " + player1Symbol);
-        System.out.println("Player 2: " + player2Symbol);
+        System.out.println("Selected slot: " + slot);
     }
 }
